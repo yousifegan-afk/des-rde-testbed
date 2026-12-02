@@ -1,0 +1,56 @@
+# Scalar reference values with sources
+quantity,value,unit,source
+ground_ignition_X,24.93,s,Goto2023 Fig9b dashed line (digitised)
+ground_shutdown_X,30.99,s,Goto2023 Fig9b dashed line (digitised)
+ground_ox_flow_start_X,23.39,s,Goto2023 Fig9b p_ple_o crosses 0.2 MPa (digitised)
+ground_fuel_flow_start_X,23.81,s,Goto2023 Fig9b p_ple_f2 crosses 0.2 MPa (digitised)
+flight_ignition_X,120.22,s,Goto2023 Fig9a dashed line (digitised)
+flight_shutdown_X,126.27,s,Goto2023 Fig9a dashed line (digitised)
+flight_ox_flow_start_X,118.56,s,Goto2023 Fig9a (digitised)
+flight_fuel_flow_start_X,119.07,s,Goto2023 Fig9a (digitised)
+second_ignition_delay,1.0,s,Goto2023 Sec II
+burn_time_nominal,6,s,Goto2023; Itouyama2022 (ground setting Dt=6 s)
+ground_mdot_avg,175,g/s,Goto2023 Sec III.B (+/-11)
+ground_phi_avg,1.2,-,Goto2023 (+/-0.2)
+ground_pc_avg,0.24,MPa(abs),Goto2023 Fig9b annotation
+flight_mdot_avg,182,g/s,Goto2023 (+/-11)
+flight_pc_avg,0.26,MPa(abs),Goto2023
+flight_thrust_avg,518,N,Goto2023
+flight_Isp,290,s,Goto2023 (+/-18)
+flight_dv,8.0,m/s,Goto2023
+flight_system_mass,389.5,kg,Goto2023
+det_freq,20.0,kHz,Goto2023 Sec III.C
+v_det_3wave,1463,m/s,Goto2023 Fig10 (ground; +omega_y direction)
+v_det_2wave,1614,m/s,Goto2023 Fig10 (ground; -omega_y direction)
+wave_switch_time_after_ignition,3,s,Goto2023 text (about 3 s)
+psd_overall_vibration,4.8,Grms,Goto2023
+ground_pt_f_ini,12.58,MPa,Goto2023 Table1
+ground_Tt_f_ini,290,K,Goto2023 Table1
+ground_pt_f_end,8.7,MPa,Goto2023 Table1 (settled after run)
+ground_Tt_f_end,282,K,Goto2023 Table1
+ground_tope_f,7.32,s,Goto2023 Table1
+ground_dm_f,306,g,Goto2023 Table1 (+/-59)
+ground_Cm_f,0.92,-,Goto2023 Table1
+ground_pt_o_ini,11.23,MPa,Goto2023 Table1
+ground_Tt_o_ini,290,K,Goto2023 Table1
+ground_pt_o_end,8.0,MPa,Goto2023 Table1
+ground_Tt_o_end,282,K,Goto2023 Table1
+ground_tope_o,7.67,s,Goto2023 Table1
+ground_dm_o,1120,g,Goto2023 Table1 (+/-223)
+ground_Cm_o,0.82,-,Goto2023 Table1
+flight_pt_f_ini,13.50,MPa,Goto2023 Table1
+flight_Tt_f_ini,298,K,Goto2023 Table1
+flight_tope_f,7.41,s,Goto2023 Table1
+flight_dm_f,305,g,Goto2023 Table1
+flight_Cm_f,0.86,-,Goto2023 Table1
+flight_pt_o_ini,11.57,MPa,Goto2023 Table1
+flight_Tt_o_ini,297,K,Goto2023 Table1
+flight_tope_o,7.65,s,Goto2023 Table1
+flight_dm_o,1057,g,Goto2023 Table1
+flight_Cm_o,0.75,-,Goto2023 Table1
+Cm_f_final,0.92,-,Goto2023 (mean of cases +/-0.06)
+Cm_o_final,0.80,-,Goto2023 (mean of cases +/-0.05)
+tank_V_f,9.64,L,Goto2023 (corrected incl. piping)
+tank_V_o,26.2,L,Goto2023 (corrected incl. piping)
+tank_V_n,3.53,L,Goto2023 (corrected incl. piping)
+n2_fill_p,13.3,MPa,Goto2023 (flight)

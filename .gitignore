@@ -1,0 +1,11 @@
+runs/
+slprj/
+*.slxc
+codegen/cache/
+codegen/slprj/
+_agent/
+_archive/
+_checkpoints/
+_staging/
+__pycache__/
+*.asv

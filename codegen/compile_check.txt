@@ -1,0 +1,4 @@
+Embedded Coder, ERT, ARM Cortex-M (portable word sizes), 13-Oct-2026 23:05:37
+Generated: C:\Users\yousi\PDaero\RDE_Testbed_Project\01_Simulink_Testbed\codegen\CPU_ert_rtw (835 lines)
+CPU.c: OK 
+ert_main.c: OK 
